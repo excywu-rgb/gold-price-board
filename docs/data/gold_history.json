@@ -652689,6 +652689,112 @@
      "shop_number": "DB20261027053751-44353"
     }
    ]
+  },
+  {
+   "time": "2026-12-15 05:47:08",
+   "lowest": 0.0272,
+   "main_low": 0.0275,
+   "main_high": 0.0307,
+   "main_count": 10,
+   "weighted_avg": 0.0323,
+   "total_qty": 1538740,
+   "total_amount": 49744.89,
+   "n_listings": 15,
+   "source_pages": 1,
+   "source_reported_total": 15,
+   "coverage_complete": true,
+   "items": [
+    {
+     "price_per_wan": 0.0272,
+     "qty_min": 1700,
+     "qty_max": 1700,
+     "shop_number": "DB20261215043838-71543"
+    },
+    {
+     "price_per_wan": 0.0273,
+     "qty_min": 5000,
+     "qty_max": 5000,
+     "shop_number": "DB20261215035053-81776"
+    },
+    {
+     "price_per_wan": 0.0275,
+     "qty_min": 1040,
+     "qty_max": 1040,
+     "shop_number": "DB20261215013743-11410"
+    },
+    {
+     "price_per_wan": 0.0275,
+     "qty_min": 1000,
+     "qty_max": 3000,
+     "shop_number": "DB20260919094947-94858"
+    },
+    {
+     "price_per_wan": 0.028,
+     "qty_min": 5400,
+     "qty_max": 5400,
+     "shop_number": "DB20261205092607-17418"
+    },
+    {
+     "price_per_wan": 0.0282,
+     "qty_min": 5000,
+     "qty_max": 21000,
+     "shop_number": "DB20261010012035-10821"
+    },
+    {
+     "price_per_wan": 0.0286,
+     "qty_min": 34300,
+     "qty_max": 34300,
+     "shop_number": "DB20260823025955-42581"
+    },
+    {
+     "price_per_wan": 0.0287,
+     "qty_min": 10000,
+     "qty_max": 50000,
+     "shop_number": "DB20261106232243-90283"
+    },
+    {
+     "price_per_wan": 0.0289,
+     "qty_min": 200,
+     "qty_max": 800,
+     "shop_number": "JS20260909024522-49032"
+    },
+    {
+     "price_per_wan": 0.0291,
+     "qty_min": 200,
+     "qty_max": 2500,
+     "shop_number": "DB20261212154115-51461"
+    },
+    {
+     "price_per_wan": 0.0298,
+     "qty_min": 4000,
+     "qty_max": 8000,
+     "shop_number": "JS20261210080626-32006"
+    },
+    {
+     "price_per_wan": 0.0307,
+     "qty_min": 40000,
+     "qty_max": 800000,
+     "shop_number": "DB20261214135607-47844"
+    },
+    {
+     "price_per_wan": 0.0317,
+     "qty_min": 20000,
+     "qty_max": 500000,
+     "shop_number": "DB20261204161452-34561"
+    },
+    {
+     "price_per_wan": 0.0485,
+     "qty_min": 30000,
+     "qty_max": 90000,
+     "shop_number": "DB20261204191332-73531"
+    },
+    {
+     "price_per_wan": 0.0739,
+     "qty_min": 16000,
+     "qty_max": 16000,
+     "shop_number": "DB20261027053751-44353"
+    }
+   ]
   }
  ]
 }
