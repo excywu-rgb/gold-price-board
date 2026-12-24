@@ -689577,6 +689577,334 @@
      "shop_number": "DB20260830090443-56364"
     }
    ]
+  },
+  {
+   "time": "2026-12-24 16:47:15",
+   "lowest": 0.029,
+   "main_low": 0.0304,
+   "main_high": 0.0353,
+   "main_count": 27,
+   "weighted_avg": 0.0348,
+   "total_qty": 3955299,
+   "total_amount": 137574.32,
+   "n_listings": 52,
+   "source_pages": 3,
+   "source_reported_total": 52,
+   "coverage_complete": true,
+   "items": [
+    {
+     "price_per_wan": 0.029,
+     "qty_min": 4000,
+     "qty_max": 4000,
+     "shop_number": "DB20261224163545-88587"
+    },
+    {
+     "price_per_wan": 0.029,
+     "qty_min": 6000,
+     "qty_max": 6000,
+     "shop_number": "DB20261224162440-55689"
+    },
+    {
+     "price_per_wan": 0.0295,
+     "qty_min": 4500,
+     "qty_max": 4500,
+     "shop_number": "DB20261224164414-98245"
+    },
+    {
+     "price_per_wan": 0.0295,
+     "qty_min": 1440,
+     "qty_max": 1440,
+     "shop_number": "DB20261224015650-69746"
+    },
+    {
+     "price_per_wan": 0.0296,
+     "qty_min": 4200,
+     "qty_max": 4200,
+     "shop_number": "DB20261202033335-87603"
+    },
+    {
+     "price_per_wan": 0.0297,
+     "qty_min": 40400,
+     "qty_max": 40400,
+     "shop_number": "DB20261224160915-37643"
+    },
+    {
+     "price_per_wan": 0.0297,
+     "qty_min": 5000,
+     "qty_max": 30000,
+     "shop_number": "DB20261224160711-79503"
+    },
+    {
+     "price_per_wan": 0.0297,
+     "qty_min": 1500,
+     "qty_max": 1500,
+     "shop_number": "DB20261224143252-37580"
+    },
+    {
+     "price_per_wan": 0.0298,
+     "qty_min": 50000,
+     "qty_max": 50000,
+     "shop_number": "DB20261118200128-58339"
+    },
+    {
+     "price_per_wan": 0.0299,
+     "qty_min": 50000,
+     "qty_max": 50000,
+     "shop_number": "DB20261224150512-37483"
+    },
+    {
+     "price_per_wan": 0.03,
+     "qty_min": 7500,
+     "qty_max": 7500,
+     "shop_number": "DB20261224160507-40359"
+    },
+    {
+     "price_per_wan": 0.03,
+     "qty_min": 9000,
+     "qty_max": 9000,
+     "shop_number": "DB20261224130511-54375"
+    },
+    {
+     "price_per_wan": 0.03,
+     "qty_min": 13245,
+     "qty_max": 13245,
+     "shop_number": "DB20260816172107-13578"
+    },
+    {
+     "price_per_wan": 0.0304,
+     "qty_min": 50000,
+     "qty_max": 200000,
+     "shop_number": "DB20260901013431-41238"
+    },
+    {
+     "price_per_wan": 0.0305,
+     "qty_min": 2500,
+     "qty_max": 2500,
+     "shop_number": "DB20261224154243-42019"
+    },
+    {
+     "price_per_wan": 0.0305,
+     "qty_min": 3000,
+     "qty_max": 3000,
+     "shop_number": "DB20261111214243-90118"
+    },
+    {
+     "price_per_wan": 0.0305,
+     "qty_min": 50000,
+     "qty_max": 250000,
+     "shop_number": "DB20260916000011-73014"
+    },
+    {
+     "price_per_wan": 0.0307,
+     "qty_min": 300,
+     "qty_max": 300,
+     "shop_number": "JS20260909024522-49032"
+    },
+    {
+     "price_per_wan": 0.031,
+     "qty_min": 45000,
+     "qty_max": 45000,
+     "shop_number": "DB20261207102738-40549"
+    },
+    {
+     "price_per_wan": 0.0312,
+     "qty_min": 1000,
+     "qty_max": 20000,
+     "shop_number": "DB20261224125155-49617"
+    },
+    {
+     "price_per_wan": 0.0313,
+     "qty_min": 7600,
+     "qty_max": 7600,
+     "shop_number": "DB20261009173927-74267"
+    },
+    {
+     "price_per_wan": 0.0314,
+     "qty_min": 6700,
+     "qty_max": 6700,
+     "shop_number": "DB20261224164644-80456"
+    },
+    {
+     "price_per_wan": 0.0314,
+     "qty_min": 7000,
+     "qty_max": 7000,
+     "shop_number": "DB20261223131709-72346"
+    },
+    {
+     "price_per_wan": 0.0315,
+     "qty_min": 10000,
+     "qty_max": 10000,
+     "shop_number": "DB20261224150209-56196"
+    },
+    {
+     "price_per_wan": 0.0316,
+     "qty_min": 10000,
+     "qty_max": 10000,
+     "shop_number": "DB20261224134307-67473"
+    },
+    {
+     "price_per_wan": 0.0317,
+     "qty_min": 36600,
+     "qty_max": 36600,
+     "shop_number": "DB20261017090001-93001"
+    },
+    {
+     "price_per_wan": 0.0317,
+     "qty_min": 50000,
+     "qty_max": 200000,
+     "shop_number": "DB20260906162353-51962"
+    },
+    {
+     "price_per_wan": 0.0318,
+     "qty_min": 20000,
+     "qty_max": 20000,
+     "shop_number": "DB20261217183320-82056"
+    },
+    {
+     "price_per_wan": 0.0318,
+     "qty_min": 100000,
+     "qty_max": 264000,
+     "shop_number": "DB20260902135901-20220"
+    },
+    {
+     "price_per_wan": 0.0319,
+     "qty_min": 10000,
+     "qty_max": 20000,
+     "shop_number": "DB20261209151539-57517"
+    },
+    {
+     "price_per_wan": 0.0319,
+     "qty_min": 10000,
+     "qty_max": 100000,
+     "shop_number": "DB20261106232243-90283"
+    },
+    {
+     "price_per_wan": 0.032,
+     "qty_min": 5500,
+     "qty_max": 5500,
+     "shop_number": "DB20261224142418-35852"
+    },
+    {
+     "price_per_wan": 0.0325,
+     "qty_min": 100000,
+     "qty_max": 430000,
+     "shop_number": "DB20260901013524-85258"
+    },
+    {
+     "price_per_wan": 0.0327,
+     "qty_min": 3500,
+     "qty_max": 3500,
+     "shop_number": "DB20260811230744-52805"
+    },
+    {
+     "price_per_wan": 0.033,
+     "qty_min": 30000,
+     "qty_max": 30000,
+     "shop_number": "DB20261224002658-25496"
+    },
+    {
+     "price_per_wan": 0.033,
+     "qty_min": 4000,
+     "qty_max": 4000,
+     "shop_number": "DB20260830152938-64831"
+    },
+    {
+     "price_per_wan": 0.034,
+     "qty_min": 20000,
+     "qty_max": 200000,
+     "shop_number": "DB20261109122154-26117"
+    },
+    {
+     "price_per_wan": 0.0345,
+     "qty_min": 5000,
+     "qty_max": 5000,
+     "shop_number": "DB20261224094016-12071"
+    },
+    {
+     "price_per_wan": 0.0351,
+     "qty_min": 19600,
+     "qty_max": 19600,
+     "shop_number": "DB20261219211022-54177"
+    },
+    {
+     "price_per_wan": 0.0353,
+     "qty_min": 30000,
+     "qty_max": 600000,
+     "shop_number": "DB20261224121810-68304"
+    },
+    {
+     "price_per_wan": 0.039,
+     "qty_min": 50000,
+     "qty_max": 50000,
+     "shop_number": "DB20261224104054-74750"
+    },
+    {
+     "price_per_wan": 0.039,
+     "qty_min": 30000,
+     "qty_max": 30000,
+     "shop_number": "DB20261224104025-21713"
+    },
+    {
+     "price_per_wan": 0.039,
+     "qty_min": 30000,
+     "qty_max": 30000,
+     "shop_number": "DB20261224103955-94671"
+    },
+    {
+     "price_per_wan": 0.039,
+     "qty_min": 20000,
+     "qty_max": 20000,
+     "shop_number": "DB20261224103925-31636"
+    },
+    {
+     "price_per_wan": 0.039,
+     "qty_min": 10000,
+     "qty_max": 10000,
+     "shop_number": "DB20261224103857-92608"
+    },
+    {
+     "price_per_wan": 0.0399,
+     "qty_min": 4214,
+     "qty_max": 4214,
+     "shop_number": "JS20261216001525-42012"
+    },
+    {
+     "price_per_wan": 0.0399,
+     "qty_min": 20000,
+     "qty_max": 35000,
+     "shop_number": "DB20260915182049-38473"
+    },
+    {
+     "price_per_wan": 0.04,
+     "qty_min": 3000,
+     "qty_max": 3000,
+     "shop_number": "DB20261027053751-44353"
+    },
+    {
+     "price_per_wan": 0.04,
+     "qty_min": 50000,
+     "qty_max": 50000,
+     "shop_number": "DB20261204174302-93228"
+    },
+    {
+     "price_per_wan": 0.04,
+     "qty_min": 200,
+     "qty_max": 1000,
+     "shop_number": "DB20261203155519-53511"
+    },
+    {
+     "price_per_wan": 0.04,
+     "qty_min": 50000,
+     "qty_max": 500000,
+     "shop_number": "DB20260830090605-10451"
+    },
+    {
+     "price_per_wan": 0.04,
+     "qty_min": 10000,
+     "qty_max": 500000,
+     "shop_number": "DB20260830090443-56364"
+    }
+   ]
   }
  ]
 }
